@@ -1,0 +1,3 @@
+Start the project in Mac with latest Node.js version:
+
+NODE_OPTIONS=--openssl-legacy-provider npm start
